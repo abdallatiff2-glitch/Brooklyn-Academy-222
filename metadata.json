@@ -1,0 +1,6 @@
+{
+  "name": "Brooklyn Academy Connect",
+  "description": "Brooklyn Academy — hybrid elementary school in Uganda with online admissions, student portal, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
